@@ -162,6 +162,9 @@ This project demonstrates the application of Machine Learning and Natural Langua
 B.Tech Student | Machine Learning Enthusiast
 
 GitHub: https://github.com/mahimaevanjelin27
+## 🌐 Live Demo
+
+🔗 [Click here to view the live app]https://fakenewsdetectionsystem-z5fw4qkzjmgwl9d6ea7a29.streamlit.app/
 
 ---
 
