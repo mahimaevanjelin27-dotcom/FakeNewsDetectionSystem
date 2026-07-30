@@ -1,3 +1,5 @@
+CITS5970
+
 # 📰 Fake News Detection System using Machine Learning
 
 ## 📌 Project Overview
